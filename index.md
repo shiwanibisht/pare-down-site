@@ -24,6 +24,8 @@ the repeats and keeps the first tile of each product.
 Pare Down asks for access one store at a time, only when you set that store
 up. Everlane has built-in settings, so turning it on there takes one click.
 
+See [what's new](changelog/) in each version.
+
 ## Privacy
 
 Pare Down has no servers and sends nothing anywhere: no analytics, no tracking,
