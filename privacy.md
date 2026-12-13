@@ -20,8 +20,7 @@ any time.
 
 ## What Pare Down reads
 
-On a store you have set up (and on Everlane, which works without setup), Pare
-Down reads the product tiles on listing pages so it can tell which tiles are
+On a store you have set up, Pare Down reads the product tiles on listing pages so it can tell which tiles are
 the same product in different colors. To do that it reads each tile's product
 name and the page's address. It never reads or stores what you type into a
 page, such as passwords, payment details or form entries.
@@ -66,9 +65,10 @@ products for you.
 - **Access to the current tab when you click the toolbar icon (activeTab):**
   so the popup can tell which site you're on.
 - **Scripting:** to run Pare Down on the stores you've set up.
-- **Access to a store's pages:** Pare Down asks for this one store at a time,
-  only when you choose to set that store up. It has access to Everlane from
-  the start so that store works without setup.
+- **Access to a store's pages:** Pare Down has access to no stores when you
+  install it. It asks for access one store at a time, only when you choose to
+  set that store up. For Everlane it has built-in settings, so turning it on
+  there is a single click, but it still asks for access first.
 
 ## Deleting your data
 

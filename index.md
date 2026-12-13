@@ -21,8 +21,8 @@ the repeats and keeps the first tile of each product.
    products that load as you scroll and products you saw on earlier pages in
    the last 24 hours.
 
-Pare Down works on Everlane without any setup. It asks for access one store at
-a time, only when you set that store up.
+Pare Down asks for access one store at a time, only when you set that store
+up. Everlane has built-in settings, so turning it on there takes one click.
 
 ## Privacy
 
