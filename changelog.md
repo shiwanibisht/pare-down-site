@@ -5,8 +5,14 @@ permalink: /changelog/
 
 # What's new in Pare Down
 
-Chrome updates Pare Down automatically. The version you have is shown on
-`chrome://extensions`.
+Your browser updates Pare Down automatically. The version you have is shown on
+`chrome://extensions` in Chrome, or `about:addons` in Firefox.
+
+## 2.0.3
+
+December 2026
+
+The first release for Firefox.
 
 ## 2.0.2
 

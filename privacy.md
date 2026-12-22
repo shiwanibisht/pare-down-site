@@ -5,17 +5,17 @@ permalink: /privacy/
 
 # Pare Down privacy policy
 
-Effective December 7, 2026
+Effective December 21, 2026
 
-Pare Down is a Chrome extension that hides duplicate product tiles (one per
-color) on store listing pages. This policy explains what it reads, what it
-stores, and where that data goes.
+Pare Down is a browser extension for Chrome and Firefox that hides duplicate
+product tiles (one per color) on store listing pages. This policy explains what
+it reads, what it stores, and where that data goes.
 
 ## The short version
 
 Pare Down has no servers. It never sends anything off your computer: no
 analytics, no tracking, no ads, and no requests to any website. Everything it
-remembers stays in Chrome's own extension storage, and you can delete it at
+remembers stays in your browser's own extension storage, and you can delete it at
 any time.
 
 ## What Pare Down reads
@@ -31,20 +31,21 @@ it's set up.
 
 ## What Pare Down stores
 
-**Settings for each store you set up**, kept in Chrome's synced extension
-storage (`chrome.storage.sync`):
+**Settings for each store you set up**, kept in your browser's synced
+extension storage (`storage.sync`):
 
 - the store's web address (for example `www.example.com`);
 - the layout you picked: CSS selectors describing a product tile and its
   name, and optionally which part of the address holds the page number;
 - whether you've paused Pare Down on that store.
 
-If Chrome sync is turned on, Chrome copies these settings to the other
-computers where you're signed in to Chrome, through your Google account. Pare
-Down's developer has no access to them.
+If your browser's sync is turned on, the browser copies these settings to the
+other computers where you're signed in: Chrome through your Google account, and
+Firefox through your Mozilla account (when add-ons are included in what it
+syncs). Pare Down's developer has no access to them.
 
 **A short memory of the pages you've browsed**, kept only on this computer in
-Chrome's local extension storage (`chrome.storage.local`), so duplicates from
+your browser's local extension storage (`storage.local`), so duplicates from
 earlier pages of a product list stay hidden on later pages:
 
 - the address of each product list, without its page number;
@@ -77,8 +78,12 @@ products for you.
   it. Its browsed-page memory expires within 24 hours.
 - **The browsed-page memory for one product list:** Shift-click the
   Pare Down badge on the page.
-- **Everything:** remove Pare Down from Chrome (`chrome://extensions`). Chrome
+- **Everything, in Chrome:** remove Pare Down on `chrome://extensions`. Chrome
   deletes all of its stored data.
+- **Everything, in Firefox:** first remove the settings for each store, as
+  above, then remove Pare Down on `about:addons`. Firefox deletes the
+  browsed-page memory, but it can keep synced store settings after an extension
+  is removed, so that they come back if you reinstall it.
 
 ## Changes
 
