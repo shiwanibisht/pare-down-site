@@ -6,10 +6,14 @@ title: Pare Down
 
 # Pare Down
 
-**See each product once.** Pare Down is a Chrome extension for online
+**See each product once.** Pare Down is a browser extension for online
 shopping. Many stores list every color of a product as its own tile, so a page
 of results can be a handful of products repeated over and over. Pare Down hides
 the repeats and keeps the first tile of each product.
+
+**Install Pare Down:**
+[Chrome](https://chromewebstore.google.com/detail/pare-down/ldcacecbgehmpnedpjdkekpoohbkbedh)
+or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/pare-down/)
 
 ![Before: The Boxy Sweater appears three times in one row. After: four different sweaters, and a badge saying 33 duplicates were hidden.](assets/before-after.png)
 
