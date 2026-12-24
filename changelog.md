@@ -8,6 +8,23 @@ permalink: /changelog/
 Your browser updates Pare Down automatically. The version you have is shown on
 `chrome://extensions` in Chrome, or `about:addons` in Firefox.
 
+## 2.1.0
+
+December 2026
+
+- **New look** for the popup, the setup bar and the badge.
+- **See what will be hidden first.** Setup now shows how many duplicates it
+  found, with examples, before it hides anything.
+- **Clearer controls.** The popup has an on/off switch for each store, and the
+  badge has a **Show all** button.
+- **Clear page memory** is now a button in the popup. It replaces Shift-clicking
+  the badge.
+- Setup no longer shows technical details.
+- **Fixed:** after an update, Pare Down could stop hiding duplicates on a store
+  until you opened its popup there.
+- In Firefox, new installs put the Pare Down button in the toolbar instead of
+  the extensions menu.
+
 ## 2.0.3
 
 December 2026

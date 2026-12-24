@@ -15,18 +15,34 @@ the repeats and keeps the first tile of each product.
 [Chrome](https://chromewebstore.google.com/detail/pare-down/ldcacecbgehmpnedpjdkekpoohbkbedh)
 or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/pare-down/)
 
-![Before: The Boxy Sweater appears three times in one row. After: four different sweaters, and a badge saying 33 duplicates were hidden.](assets/before-after.png)
+![Before: the Cashmere Fisherman Crew appears three times in one row, in blue, burgundy and green. After: four different products, and a badge saying 34 duplicates were hidden, with a Show all button.](assets/before-after.png)
 
 ## How it works
 
-1. Open a store's product list and click the Pare Down icon.
-2. Click any product, then click its name. That teaches Pare Down the store's layout.
-3. From then on, duplicates are hidden on that store automatically, including
-   products that load as you scroll and products you saw on earlier pages in
-   the last 24 hours.
+1. Open a store's product list, click the Pare Down icon, then click
+   **Set up this store**.
+2. Click any product. Pare Down finds the others like it.
+3. Click the product's name, or let Pare Down find the names for you.
+4. Check the preview of what will be hidden, then click **Hide duplicates**.
+
+![Setting up a store: three products outlined, and a bar that says Found 99 products, with a Looks right button.](assets/setup-click-a-product.png)
+
+![The preview: 36 duplicates to hide, 99 products become 63, with two example products and a Hide duplicates button.](assets/setup-preview.png)
+
+From then on, duplicates are hidden on that store automatically, including
+products that load as you scroll and products you saw on earlier pages in the
+last 24 hours.
 
 Pare Down asks for access one store at a time, only when you set that store
-up. Everlane has built-in settings, so turning it on there takes one click.
+up. Everlane has built-in settings, so there you just click **Turn on**.
+
+## Changing your mind
+
+- **See everything:** click **Show all** on the badge, or use the switch in
+  Pare Down's popup. Either one turns it back on, too.
+- **Forget the pages you've browsed:** click **Clear page memory** in the popup.
+- **Start over on a store:** click **Set up again** or **Remove this store** in
+  the popup.
 
 See [what's new](changelog/) in each version.
 
