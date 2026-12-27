@@ -10,6 +10,15 @@ Your browser updates Pare Down automatically. The version you have is shown on
 Android, open the menu, then **Extensions** → **Manage extensions** →
 **Pare Down** → **Details**.
 
+## 2.3.0
+
+December 2026
+
+- If you like Pare Down, there's now a small **Buy me a coffee** link at the
+  bottom of the popup. It's optional, and nothing about how Pare Down works has
+  changed.
+- In Chrome, this version also includes the "tap" wording from 2.2.0.
+
 ## 2.2.0
 
 December 2026, Firefox only
