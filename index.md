@@ -13,7 +13,8 @@ the repeats and keeps the first tile of each product.
 
 **Install Pare Down:**
 [Chrome](https://chromewebstore.google.com/detail/pare-down/ldcacecbgehmpnedpjdkekpoohbkbedh)
-or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/pare-down/)
+or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/pare-down/),
+including Firefox for Android (version 142 or later)
 
 ![Before: the Cashmere Fisherman Crew appears three times in one row, in blue, burgundy and green. After: four different products, and a badge saying 34 duplicates were hidden, with a Show all button.](assets/before-after.png)
 
@@ -24,6 +25,9 @@ or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/pare-down/)
 2. Click any product. Pare Down finds the others like it.
 3. Click the product's name, or let Pare Down find the names for you.
 4. Check the preview of what will be hidden, then click **Hide duplicates**.
+
+**On an Android phone,** open Pare Down from Firefox's menu, under
+**Extensions**, and tap where these steps say click.
 
 ![Setting up a store: three products outlined, and a bar that says Found 99 products, with a Looks right button.](assets/setup-click-a-product.png)
 
