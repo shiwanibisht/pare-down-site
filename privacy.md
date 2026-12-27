@@ -7,13 +7,14 @@ permalink: /privacy/
 
 Effective December 27, 2026
 
-Pare Down is a browser extension for Chrome and Firefox that hides duplicate
-product tiles (one per color) on store listing pages. This policy explains what
-it reads, what it stores, and where that data goes.
+Pare Down is a browser extension for Chrome and Firefox, including Firefox for
+Android, that hides duplicate product tiles (one per color) on store listing
+pages. This policy explains what it reads, what it stores, and where that data
+goes.
 
 ## The short version
 
-Pare Down has no servers. It never sends anything off your computer: no
+Pare Down has no servers. It never sends anything off your device: no
 analytics, no tracking, no ads, and no requests to any website. Everything it
 remembers stays in your browser's own extension storage, and you can delete it at
 any time.
@@ -42,9 +43,10 @@ extension storage (`storage.sync`):
 If your browser's sync is turned on, the browser copies these settings to the
 other computers where you're signed in: Chrome through your Google account, and
 Firefox through your Mozilla account (when add-ons are included in what it
-syncs). Pare Down's developer has no access to them.
+syncs). Firefox for Android doesn't sync them, so they stay on your phone. Pare
+Down's developer has no access to them.
 
-**A short memory of the pages you've browsed**, kept only on this computer in
+**A short memory of the pages you've browsed**, kept only on this device in
 your browser's local extension storage (`storage.local`), so duplicates from
 earlier pages of a product list stay hidden on later pages:
 
@@ -54,7 +56,7 @@ earlier pages of a product list stay hidden on later pages:
 This memory is ignored after 24 hours, and Pare Down deletes expired entries
 the next time it runs.
 
-**A note of the store you're setting up**, kept only in this computer's memory
+**A note of the store you're setting up**, kept only in this device's memory
 (`storage.session`) while your browser asks you to allow access: the store's
 address, which tab you're in, which kind of setup you started, and when. Pare
 Down uses it to carry on once you allow access, then deletes it. If you don't
@@ -69,7 +71,7 @@ products for you.
 ## Permissions
 
 - **Storage:** to keep the settings and short-term memory described above.
-- **Access to the current tab when you click the toolbar icon (activeTab):**
+- **Access to the current tab when you open Pare Down (activeTab):**
   so the popup can tell which site you're on.
 - **Scripting:** to run Pare Down on the stores you've set up.
 - **Access to a store's pages:** Pare Down has access to no stores when you
@@ -88,9 +90,11 @@ products for you.
 - **Everything, in Chrome:** remove Pare Down on `chrome://extensions`. Chrome
   deletes all of its stored data.
 - **Everything, in Firefox:** first remove each store, as
-  above, then remove Pare Down on `about:addons`. Firefox deletes the
-  browsed-page memory, but it can keep synced store settings after an extension
-  is removed, so that they come back if you reinstall it.
+  above, then remove Pare Down on `about:addons`. In Firefox for Android, open
+  the menu, then **Extensions** → **Manage extensions** → **Pare Down** →
+  **Remove**. Firefox deletes the browsed-page memory, but it can keep synced
+  store settings after an extension is removed, so that they come back if you
+  reinstall it.
 
 ## Changes
 

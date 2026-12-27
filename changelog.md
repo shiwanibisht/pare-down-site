@@ -6,7 +6,19 @@ permalink: /changelog/
 # What's new in Pare Down
 
 Your browser updates Pare Down automatically. The version you have is shown on
-`chrome://extensions` in Chrome, or `about:addons` in Firefox.
+`chrome://extensions` in Chrome, or `about:addons` in Firefox. In Firefox for
+Android, open the menu, then **Extensions** → **Manage extensions** →
+**Pare Down** → **Details**.
+
+## 2.2.0
+
+December 2026, Firefox only
+
+- **Pare Down now works in Firefox for Android** (version 142 or later). Open it
+  from Firefox's menu, under **Extensions**.
+- On touchscreens, the setup steps now say "tap" instead of "click".
+- Stores you set up on your phone stay on your phone. They don't sync with your
+  computer.
 
 ## 2.1.1
 
