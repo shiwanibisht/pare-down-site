@@ -8,6 +8,13 @@ permalink: /changelog/
 Your browser updates Pare Down automatically. The version you have is shown on
 `chrome://extensions` in Chrome, or `about:addons` in Firefox.
 
+## 2.1.1
+
+December 2026
+
+- Setting up a store is quicker. After you allow access, setup opens on the
+  page by itself, so you no longer have to click the Pare Down button again.
+
 ## 2.1.0
 
 December 2026

@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Pare Down privacy policy
 
-Effective December 25, 2026
+Effective December 27, 2026
 
 Pare Down is a browser extension for Chrome and Firefox that hides duplicate
 product tiles (one per color) on store listing pages. This policy explains what
@@ -53,6 +53,12 @@ earlier pages of a product list stay hidden on later pages:
 
 This memory is ignored after 24 hours, and Pare Down deletes expired entries
 the next time it runs.
+
+**A note of the store you're setting up**, kept only in this computer's memory
+(`storage.session`) while your browser asks you to allow access: the store's
+address, which tab you're in, which kind of setup you started, and when. Pare
+Down uses it to carry on once you allow access, then deletes it. If you don't
+allow access, it's gone when you close the browser at the latest.
 
 ## What Pare Down shares
 
