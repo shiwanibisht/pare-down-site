@@ -60,6 +60,6 @@ no ads. Read the [privacy policy](privacy/).
 Questions, problems or a store that doesn't work: email shiwanibisht.dev@gmail.com.
 
 Pare Down is free, and I make it in my spare time. If it saves you some
-scrolling, you can [buy me a coffee](https://ko-fi.com/YOUR_KOFI_NAME).
+scrolling, you can [buy me a coffee](https://ko-fi.com/shiwanibisht).
 
 Pare Down isn't affiliated with any of the stores it works on.
